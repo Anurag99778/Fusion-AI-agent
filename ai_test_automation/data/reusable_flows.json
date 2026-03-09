@@ -1,0 +1,481 @@
+{
+  "flows": [
+    {
+      "test_case": "Add Absence \u2013 Oracle Fusion HCM (STABLE)",
+      "file": "absence.spec.js",
+      "module": "Time & Absences",
+      "urls_navigated": [
+        "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/"
+      ],
+      "dropdown_interactions": [],
+      "search_select_interactions": [],
+      "button_clicks": [
+        "Sign In"
+      ],
+      "navigation_links": [
+        "Time and Absences"
+      ],
+      "uses_click_continue": false
+    },
+    {
+      "test_case": "Add Time Card \u2013 Direct Submit (STABLE)",
+      "file": "addTimeCard.spec.js",
+      "module": "Unknown",
+      "urls_navigated": [
+        "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/"
+      ],
+      "dropdown_interactions": [],
+      "search_select_interactions": [],
+      "button_clicks": [
+        "Sign In"
+      ],
+      "navigation_links": [
+        "Time and Absences"
+      ],
+      "uses_click_continue": false
+    },
+    {
+      "test_case": "Add Time Card \u2013 Direct Submit (Fusion STABLE)",
+      "file": "addTimeCard.spec.js",
+      "module": "Unknown",
+      "urls_navigated": [
+        "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/"
+      ],
+      "dropdown_interactions": [],
+      "search_select_interactions": [],
+      "button_clicks": [
+        "Sign In"
+      ],
+      "navigation_links": [
+        "Time and Absences"
+      ],
+      "uses_click_continue": false
+    },
+    {
+      "test_case": "Global HR \u2013 Create Grade (Oracle HCM Fusion)",
+      "file": "createGrade.spec.js",
+      "module": "Global HR",
+      "urls_navigated": [
+        "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/"
+      ],
+      "dropdown_interactions": [],
+      "search_select_interactions": [],
+      "button_clicks": [],
+      "navigation_links": [
+        "My Client Groups"
+      ],
+      "uses_click_continue": false
+    },
+    {
+      "test_case": "Reports & Analytics \u2013 Export Report (Oracle HCM Fusion POC)",
+      "file": "downloadreport.spec.js",
+      "module": "Unknown",
+      "urls_navigated": [
+        "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/"
+      ],
+      "dropdown_interactions": [],
+      "search_select_interactions": [],
+      "button_clicks": [],
+      "navigation_links": [
+        "Tools",
+        "Reports and Analytics",
+        "OK"
+      ],
+      "uses_click_continue": false
+    },
+    {
+      "test_case": "Oracle HCM \u2013 Create Job Requisition (Redwood SAFE)",
+      "file": "finaltestscript.spec.js",
+      "module": "Recruiting",
+      "urls_navigated": [
+        "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/redwood/recruiting-hiring/requisition/create",
+        "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/"
+      ],
+      "dropdown_interactions": [
+        {
+          "label": "Create Requisition Using",
+          "value": "Job"
+        },
+        {
+          "label": "Job",
+          "value": "Account Executive"
+        },
+        {
+          "label": "Hiring Manager",
+          "value": "Wendy Flynn"
+        },
+        {
+          "label": "Recruiter",
+          "value": "Conrad Recruiter"
+        },
+        {
+          "label": "Recruiting Type",
+          "value": "Professional"
+        }
+      ],
+      "search_select_interactions": [],
+      "button_clicks": [
+        "Submit"
+      ],
+      "navigation_links": [],
+      "uses_click_continue": true
+    },
+    {
+      "test_case": "Oracle HCM \u2013 Create Job Requisition (from live recording)",
+      "file": "jobreq-from-recordings.spec.js",
+      "module": "Recruiting",
+      "urls_navigated": [
+        "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/faces/FuseWelcome?_adf.ctrl-state=of7c6y9mc_5&fnd=%3B%3B%3B%3Bfalse%3B256%3B%3B%3B&_afrLoop=2519544541120933",
+        "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/redwood/internalmobility/opportunitymarketplace/search",
+        "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/faces/AtkHomePageWelcome?_adf.ctrl-state=of7c6y9mc_1&_adf.no-new-window-redirect=true&_afrLoop=2519523237285005&_afrWindowMode=2&_afrWindowId=null&_afrFS=16&_afrMT=screen&_afrMFW=1280&_afrMFH=720&_afrMFDW=1280&_afrMFDH=720&_afrMFC=8&_afrMFCI=0&_afrMFM=0&_afrMFR=96&_afrMFG=0&_afrMFS=0&_afrMFO=0"
+      ],
+      "dropdown_interactions": [],
+      "search_select_interactions": [],
+      "button_clicks": [],
+      "navigation_links": [],
+      "uses_click_continue": false
+    },
+    {
+      "test_case": "Oracle HCM \u2013 Create Job Requisition (Redwood SAFE)",
+      "file": "jobreq.spec.js",
+      "module": "Recruiting",
+      "urls_navigated": [
+        "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/redwood/recruiting-hiring/requisition/create",
+        "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/"
+      ],
+      "dropdown_interactions": [
+        {
+          "label": "Create Requisition Using",
+          "value": "Job"
+        },
+        {
+          "label": "Job",
+          "value": "Account Executive"
+        },
+        {
+          "label": "Worker Type",
+          "value": "Professional"
+        },
+        {
+          "label": "Candidate Selection Process",
+          "value": "Default Candidate Selection"
+        },
+        {
+          "label": "External Application Flow",
+          "value": "External Apply Flow - ORA_GLOBAL_EXTERNAL"
+        }
+      ],
+      "search_select_interactions": [
+        {
+          "label": "Hiring Manager",
+          "value": "Wendy"
+        },
+        {
+          "label": "Recruiter",
+          "value": "Conrad"
+        }
+      ],
+      "button_clicks": [
+        "Sign In",
+        "Continue",
+        "Submit",
+        "Create"
+      ],
+      "navigation_links": [
+        "Opportunity Marketplace"
+      ],
+      "uses_click_continue": true
+    },
+    {
+      "test_case": "Oracle HCM \u2013 Create Job Requisition (Redwood PERFECT)",
+      "file": "jobreq.spec.js",
+      "module": "Recruiting",
+      "urls_navigated": [
+        "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/redwood/recruiting-hiring/requisition/create",
+        "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/"
+      ],
+      "dropdown_interactions": [
+        {
+          "label": "Create Requisition Using",
+          "value": "Job"
+        },
+        {
+          "label": "Job",
+          "value": "Account Executive"
+        },
+        {
+          "label": "Worker Type",
+          "value": "Professional"
+        },
+        {
+          "label": "Candidate Selection Process",
+          "value": "Default Candidate Selection"
+        },
+        {
+          "label": "External Application Flow",
+          "value": "External Apply Flow - ORA_GLOBAL_EXTERNAL"
+        }
+      ],
+      "search_select_interactions": [
+        {
+          "label": "Hiring Manager",
+          "value": "Wendy"
+        },
+        {
+          "label": "Recruiter",
+          "value": "Conrad"
+        }
+      ],
+      "button_clicks": [
+        "Sign In",
+        "Continue",
+        "Submit",
+        "Create"
+      ],
+      "navigation_links": [
+        "Opportunity Marketplace"
+      ],
+      "uses_click_continue": true
+    },
+    {
+      "test_case": "Add Absence \u2013 Oracle Fusion HCM (STABLE)",
+      "file": "test.spec.js",
+      "module": "Time & Absences",
+      "urls_navigated": [
+        "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/"
+      ],
+      "dropdown_interactions": [],
+      "search_select_interactions": [],
+      "button_clicks": [
+        "Sign In"
+      ],
+      "navigation_links": [
+        "Time and Absences"
+      ],
+      "uses_click_continue": false
+    },
+    {
+      "test_case": "Oracle HCM \u2013 Create Job Requisition (Redwood SAFE)",
+      "file": "test1.spec.js",
+      "module": "Recruiting",
+      "urls_navigated": [
+        "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/redwood/recruiting-hiring/requisition/create",
+        "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/"
+      ],
+      "dropdown_interactions": [
+        {
+          "label": "Create Requisition Using",
+          "value": "Job"
+        },
+        {
+          "label": "Job",
+          "value": "Account Executive"
+        },
+        {
+          "label": "Hiring Manager",
+          "value": "Wendy Flynn"
+        },
+        {
+          "label": "Recruiter",
+          "value": "Conrad Recruiter"
+        },
+        {
+          "label": "Recruiting Type",
+          "value": "Professional"
+        },
+        {
+          "label": "Candidate Selection Process",
+          "value": "Default Candidate Selection Process - CSP-DEFAULT"
+        },
+        {
+          "label": "External Application Flow",
+          "value": "External Apply Flow - ORA_GLOBAL_EXTERNAL"
+        }
+      ],
+      "search_select_interactions": [],
+      "button_clicks": [
+        "Submit"
+      ],
+      "navigation_links": [],
+      "uses_click_continue": true
+    },
+    {
+      "test_case": "Oracle HCM \u2013 Create Job Requisition (Redwood SAFE)",
+      "file": "test2.spec.js",
+      "module": "Recruiting",
+      "urls_navigated": [
+        "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/redwood/recruiting-hiring/requisition/create",
+        "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/"
+      ],
+      "dropdown_interactions": [
+        {
+          "label": "Create Requisition Using",
+          "value": "Job"
+        },
+        {
+          "label": "Job",
+          "value": "Account Executive"
+        },
+        {
+          "label": "Hiring Manager",
+          "value": "Wendy Flynn"
+        },
+        {
+          "label": "Recruiter",
+          "value": "Conrad Recruiter"
+        },
+        {
+          "label": "Recruiting Type",
+          "value": "Professional"
+        },
+        {
+          "label": "Candidate Selection Process",
+          "value": "Default Candidate Selection Process - CSP-DEFAULT"
+        },
+        {
+          "label": "External Application Flow",
+          "value": "External Apply Flow - ORA_GLOBAL_EXTERNAL"
+        }
+      ],
+      "search_select_interactions": [],
+      "button_clicks": [
+        "Submit"
+      ],
+      "navigation_links": [],
+      "uses_click_continue": true
+    },
+    {
+      "test_case": "Oracle HCM \u2013 Create Job Requisition (Redwood SAFE)",
+      "file": "testing.spec.js",
+      "module": "Recruiting",
+      "urls_navigated": [
+        "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/redwood/recruiting-hiring/requisition/create",
+        "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/"
+      ],
+      "dropdown_interactions": [
+        {
+          "label": "Create Requisition Using",
+          "value": "Job"
+        },
+        {
+          "label": "Job",
+          "value": "Account Executive"
+        },
+        {
+          "label": "Hiring Manager",
+          "value": "Wendy Flynn"
+        },
+        {
+          "label": "Recruiter",
+          "value": "Conrad Recruiter"
+        },
+        {
+          "label": "Recruiting Type",
+          "value": "Professional"
+        },
+        {
+          "label": "Candidate Selection Process",
+          "value": "Default Candidate Selection Process - CSP-DEFAULT"
+        },
+        {
+          "label": "External Application Flow",
+          "value": "External Apply Flow - ORA_GLOBAL_EXTERNAL"
+        }
+      ],
+      "search_select_interactions": [],
+      "button_clicks": [
+        "Submit"
+      ],
+      "navigation_links": [],
+      "uses_click_continue": true
+    },
+    {
+      "test_case": "Oracle HCM \u2013 Create Job Requisition (Redwood SAFE)",
+      "file": "testjob.spec.js",
+      "module": "Recruiting",
+      "urls_navigated": [
+        "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/redwood/recruiting-hiring/requisition/create",
+        "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/"
+      ],
+      "dropdown_interactions": [
+        {
+          "label": "Create Requisition Using",
+          "value": "Job"
+        },
+        {
+          "label": "Job",
+          "value": "Account Executive"
+        },
+        {
+          "label": "Hiring Manager",
+          "value": "Wendy Flynn"
+        },
+        {
+          "label": "Recruiter",
+          "value": "Conrad Recruiter"
+        },
+        {
+          "label": "Worker Type",
+          "value": "Professional"
+        }
+      ],
+      "search_select_interactions": [],
+      "button_clicks": [
+        "Submit"
+      ],
+      "navigation_links": [],
+      "uses_click_continue": true
+    },
+    {
+      "test_case": "Oracle HCM \u2013 Create Job Requisition (Redwood SAFE)",
+      "file": "testscriptwithsc.spec.js",
+      "module": "Recruiting",
+      "urls_navigated": [
+        "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/redwood/recruiting-hiring/requisition/create",
+        "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/"
+      ],
+      "dropdown_interactions": [
+        {
+          "label": "Create Requisition Using",
+          "value": "Job"
+        },
+        {
+          "label": "Job",
+          "value": "Account Executive"
+        },
+        {
+          "label": "Hiring Manager",
+          "value": "Wendy Flynn"
+        },
+        {
+          "label": "Recruiter",
+          "value": "Conrad Recruiter"
+        },
+        {
+          "label": "Recruiting Type",
+          "value": "Professional"
+        }
+      ],
+      "search_select_interactions": [],
+      "button_clicks": [
+        "Submit"
+      ],
+      "navigation_links": [],
+      "uses_click_continue": true
+    },
+    {
+      "test_case": "Prototype: Fill Timecard using AI reasoning (local test UI)",
+      "file": "timecard.spec.js",
+      "module": "Time Management",
+      "urls_navigated": [
+        "http://127.0.0.1:8080/timecard.html"
+      ],
+      "dropdown_interactions": [],
+      "search_select_interactions": [],
+      "button_clicks": [],
+      "navigation_links": [],
+      "uses_click_continue": false
+    }
+  ],
+  "total": 16
+}

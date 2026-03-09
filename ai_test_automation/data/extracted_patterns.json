@@ -1,0 +1,705 @@
+{
+  "test_cases": [
+    {
+      "file": "absence.spec.js",
+      "name": "Add Absence \u2013 Oracle Fusion HCM (STABLE)"
+    },
+    {
+      "file": "addTimeCard.spec.js",
+      "name": "Add Time Card \u2013 Direct Submit (STABLE)"
+    },
+    {
+      "file": "addTimeCard.spec.js",
+      "name": "Add Time Card \u2013 Direct Submit (Fusion STABLE)"
+    },
+    {
+      "file": "createGrade.spec.js",
+      "name": "Global HR \u2013 Create Grade (Oracle HCM Fusion)"
+    },
+    {
+      "file": "downloadreport.spec.js",
+      "name": "Reports & Analytics \u2013 Export Report (Oracle HCM Fusion POC)"
+    },
+    {
+      "file": "finaltestscript.spec.js",
+      "name": "Oracle HCM \u2013 Create Job Requisition (Redwood SAFE)"
+    },
+    {
+      "file": "jobreq-from-recordings.spec.js",
+      "name": "Oracle HCM \u2013 Create Job Requisition (from live recording)"
+    },
+    {
+      "file": "jobreq.spec.js",
+      "name": "Oracle HCM \u2013 Create Job Requisition (Redwood SAFE)"
+    },
+    {
+      "file": "jobreq.spec.js",
+      "name": "Oracle HCM \u2013 Create Job Requisition (Redwood PERFECT)"
+    },
+    {
+      "file": "test.spec.js",
+      "name": "Add Absence \u2013 Oracle Fusion HCM (STABLE)"
+    },
+    {
+      "file": "test1.spec.js",
+      "name": "Oracle HCM \u2013 Create Job Requisition (Redwood SAFE)"
+    },
+    {
+      "file": "test2.spec.js",
+      "name": "Oracle HCM \u2013 Create Job Requisition (Redwood SAFE)"
+    },
+    {
+      "file": "testing.spec.js",
+      "name": "Oracle HCM \u2013 Create Job Requisition (Redwood SAFE)"
+    },
+    {
+      "file": "testjob.spec.js",
+      "name": "Oracle HCM \u2013 Create Job Requisition (Redwood SAFE)"
+    },
+    {
+      "file": "testscriptwithsc.spec.js",
+      "name": "Oracle HCM \u2013 Create Job Requisition (Redwood SAFE)"
+    },
+    {
+      "file": "timecard.spec.js",
+      "name": "Prototype: Fill Timecard using AI reasoning (local test UI)"
+    }
+  ],
+  "login_users": [
+    {
+      "file": "absence.spec.js",
+      "username": "adam.richardson"
+    },
+    {
+      "file": "addTimeCard.spec.js",
+      "username": "adam.richardson"
+    },
+    {
+      "file": "addTimeCard.spec.js",
+      "username": "adam.richardson"
+    },
+    {
+      "file": "createGrade.spec.js",
+      "username": "wendy.flynn"
+    },
+    {
+      "file": "downloadreport.spec.js",
+      "username": "wendy.flynn"
+    },
+    {
+      "file": "finaltestscript.spec.js",
+      "username": "wendy.flynn"
+    },
+    {
+      "file": "jobreq.spec.js",
+      "username": "wendy.flynn"
+    },
+    {
+      "file": "test.spec.js",
+      "username": "adam.richardson"
+    },
+    {
+      "file": "test1.spec.js",
+      "username": "wendy.flynn"
+    },
+    {
+      "file": "test2.spec.js",
+      "username": "wendy.flynn"
+    },
+    {
+      "file": "testing.spec.js",
+      "username": "wendy.flynn"
+    },
+    {
+      "file": "testjob.spec.js",
+      "username": "wendy.flynn"
+    },
+    {
+      "file": "testscriptwithsc.spec.js",
+      "username": "wendy.flynn"
+    }
+  ],
+  "urls_used": [
+    {
+      "file": "absence.spec.js",
+      "url": "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/"
+    },
+    {
+      "file": "addTimeCard.spec.js",
+      "url": "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/"
+    },
+    {
+      "file": "addTimeCard.spec.js",
+      "url": "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/"
+    },
+    {
+      "file": "createGrade.spec.js",
+      "url": "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/"
+    },
+    {
+      "file": "downloadreport.spec.js",
+      "url": "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/"
+    },
+    {
+      "file": "finaltestscript.spec.js",
+      "url": "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/"
+    },
+    {
+      "file": "finaltestscript.spec.js",
+      "url": "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/redwood/recruiting-hiring/requisition/create"
+    },
+    {
+      "file": "jobreq-from-recordings.spec.js",
+      "url": "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/faces/AtkHomePageWelcome?_adf.ctrl-state=of7c6y9mc_1&_adf.no-new-window-redirect=true&_afrLoop=2519523237285005&_afrWindowMode=2&_afrWindowId=null&_afrFS=16&_afrMT=screen&_afrMFW=1280&_afrMFH=720&_afrMFDW=1280&_afrMFDH=720&_afrMFC=8&_afrMFCI=0&_afrMFM=0&_afrMFR=96&_afrMFG=0&_afrMFS=0&_afrMFO=0"
+    },
+    {
+      "file": "jobreq-from-recordings.spec.js",
+      "url": "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/faces/FuseWelcome?_adf.ctrl-state=of7c6y9mc_5&fnd=%3B%3B%3B%3Bfalse%3B256%3B%3B%3B&_afrLoop=2519544541120933"
+    },
+    {
+      "file": "jobreq-from-recordings.spec.js",
+      "url": "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/redwood/internalmobility/opportunitymarketplace/search"
+    },
+    {
+      "file": "jobreq.spec.js",
+      "url": "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/"
+    },
+    {
+      "file": "jobreq.spec.js",
+      "url": "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/redwood/recruiting-hiring/requisition/create"
+    },
+    {
+      "file": "test.spec.js",
+      "url": "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/"
+    },
+    {
+      "file": "test1.spec.js",
+      "url": "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/"
+    },
+    {
+      "file": "test1.spec.js",
+      "url": "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/redwood/recruiting-hiring/requisition/create"
+    },
+    {
+      "file": "test2.spec.js",
+      "url": "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/"
+    },
+    {
+      "file": "test2.spec.js",
+      "url": "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/redwood/recruiting-hiring/requisition/create"
+    },
+    {
+      "file": "testing.spec.js",
+      "url": "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/"
+    },
+    {
+      "file": "testing.spec.js",
+      "url": "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/redwood/recruiting-hiring/requisition/create"
+    },
+    {
+      "file": "testjob.spec.js",
+      "url": "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/"
+    },
+    {
+      "file": "testjob.spec.js",
+      "url": "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/redwood/recruiting-hiring/requisition/create"
+    },
+    {
+      "file": "testscriptwithsc.spec.js",
+      "url": "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/"
+    },
+    {
+      "file": "testscriptwithsc.spec.js",
+      "url": "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/redwood/recruiting-hiring/requisition/create"
+    },
+    {
+      "file": "timecard.spec.js",
+      "url": "http://127.0.0.1:8080/timecard.html"
+    }
+  ],
+  "button_clicks": [
+    {
+      "file": "absence.spec.js",
+      "label": "Sign In"
+    },
+    {
+      "file": "addTimeCard.spec.js",
+      "label": "Sign In"
+    },
+    {
+      "file": "addTimeCard.spec.js",
+      "label": "Sign In"
+    },
+    {
+      "file": "finaltestscript.spec.js",
+      "label": "Submit"
+    },
+    {
+      "file": "jobreq.spec.js",
+      "label": "Submit"
+    },
+    {
+      "file": "jobreq.spec.js",
+      "label": "Sign In"
+    },
+    {
+      "file": "jobreq.spec.js",
+      "label": "Create"
+    },
+    {
+      "file": "jobreq.spec.js",
+      "label": "Continue"
+    },
+    {
+      "file": "test.spec.js",
+      "label": "Sign In"
+    },
+    {
+      "file": "test1.spec.js",
+      "label": "Submit"
+    },
+    {
+      "file": "test2.spec.js",
+      "label": "Submit"
+    },
+    {
+      "file": "testing.spec.js",
+      "label": "Submit"
+    },
+    {
+      "file": "testjob.spec.js",
+      "label": "Submit"
+    },
+    {
+      "file": "testscriptwithsc.spec.js",
+      "label": "Submit"
+    }
+  ],
+  "navigation_links": [
+    {
+      "file": "absence.spec.js",
+      "link": "Time and Absences"
+    },
+    {
+      "file": "addTimeCard.spec.js",
+      "link": "Time and Absences"
+    },
+    {
+      "file": "addTimeCard.spec.js",
+      "link": "Time and Absences"
+    },
+    {
+      "file": "createGrade.spec.js",
+      "link": "My Client Groups"
+    },
+    {
+      "file": "downloadreport.spec.js",
+      "link": "Tools"
+    },
+    {
+      "file": "downloadreport.spec.js",
+      "link": "Reports and Analytics"
+    },
+    {
+      "file": "downloadreport.spec.js",
+      "link": "OK"
+    },
+    {
+      "file": "jobreq.spec.js",
+      "link": "Opportunity Marketplace"
+    },
+    {
+      "file": "test.spec.js",
+      "link": "Time and Absences"
+    }
+  ],
+  "dropdown_selects": [
+    {
+      "file": "finaltestscript.spec.js",
+      "label": "Create Requisition Using",
+      "value": "Job"
+    },
+    {
+      "file": "finaltestscript.spec.js",
+      "label": "Job",
+      "value": "Account Executive"
+    },
+    {
+      "file": "finaltestscript.spec.js",
+      "label": "Hiring Manager",
+      "value": "Wendy Flynn"
+    },
+    {
+      "file": "finaltestscript.spec.js",
+      "label": "Recruiter",
+      "value": "Conrad Recruiter"
+    },
+    {
+      "file": "finaltestscript.spec.js",
+      "label": "Recruiting Type",
+      "value": "Professional"
+    },
+    {
+      "file": "jobreq.spec.js",
+      "label": "Create Requisition Using",
+      "value": "Job"
+    },
+    {
+      "file": "jobreq.spec.js",
+      "label": "Job",
+      "value": "Account Executive"
+    },
+    {
+      "file": "jobreq.spec.js",
+      "label": "Worker Type",
+      "value": "Professional"
+    },
+    {
+      "file": "jobreq.spec.js",
+      "label": "Candidate Selection Process",
+      "value": "Default Candidate Selection"
+    },
+    {
+      "file": "jobreq.spec.js",
+      "label": "External Application Flow",
+      "value": "External Apply Flow - ORA_GLOBAL_EXTERNAL"
+    },
+    {
+      "file": "test1.spec.js",
+      "label": "Create Requisition Using",
+      "value": "Job"
+    },
+    {
+      "file": "test1.spec.js",
+      "label": "Job",
+      "value": "Account Executive"
+    },
+    {
+      "file": "test1.spec.js",
+      "label": "Hiring Manager",
+      "value": "Wendy Flynn"
+    },
+    {
+      "file": "test1.spec.js",
+      "label": "Recruiter",
+      "value": "Conrad Recruiter"
+    },
+    {
+      "file": "test1.spec.js",
+      "label": "Recruiting Type",
+      "value": "Professional"
+    },
+    {
+      "file": "test1.spec.js",
+      "label": "Candidate Selection Process",
+      "value": "Default Candidate Selection Process - CSP-DEFAULT"
+    },
+    {
+      "file": "test1.spec.js",
+      "label": "External Application Flow",
+      "value": "External Apply Flow - ORA_GLOBAL_EXTERNAL"
+    },
+    {
+      "file": "test2.spec.js",
+      "label": "Create Requisition Using",
+      "value": "Job"
+    },
+    {
+      "file": "test2.spec.js",
+      "label": "Job",
+      "value": "Account Executive"
+    },
+    {
+      "file": "test2.spec.js",
+      "label": "Hiring Manager",
+      "value": "Wendy Flynn"
+    },
+    {
+      "file": "test2.spec.js",
+      "label": "Recruiter",
+      "value": "Conrad Recruiter"
+    },
+    {
+      "file": "test2.spec.js",
+      "label": "Recruiting Type",
+      "value": "Professional"
+    },
+    {
+      "file": "test2.spec.js",
+      "label": "Candidate Selection Process",
+      "value": "Default Candidate Selection Process - CSP-DEFAULT"
+    },
+    {
+      "file": "test2.spec.js",
+      "label": "External Application Flow",
+      "value": "External Apply Flow - ORA_GLOBAL_EXTERNAL"
+    },
+    {
+      "file": "testing.spec.js",
+      "label": "Create Requisition Using",
+      "value": "Job"
+    },
+    {
+      "file": "testing.spec.js",
+      "label": "Job",
+      "value": "Account Executive"
+    },
+    {
+      "file": "testing.spec.js",
+      "label": "Hiring Manager",
+      "value": "Wendy Flynn"
+    },
+    {
+      "file": "testing.spec.js",
+      "label": "Recruiter",
+      "value": "Conrad Recruiter"
+    },
+    {
+      "file": "testing.spec.js",
+      "label": "Recruiting Type",
+      "value": "Professional"
+    },
+    {
+      "file": "testing.spec.js",
+      "label": "Candidate Selection Process",
+      "value": "Default Candidate Selection Process - CSP-DEFAULT"
+    },
+    {
+      "file": "testing.spec.js",
+      "label": "External Application Flow",
+      "value": "External Apply Flow - ORA_GLOBAL_EXTERNAL"
+    },
+    {
+      "file": "testjob.spec.js",
+      "label": "Create Requisition Using",
+      "value": "Job"
+    },
+    {
+      "file": "testjob.spec.js",
+      "label": "Job",
+      "value": "Account Executive"
+    },
+    {
+      "file": "testjob.spec.js",
+      "label": "Hiring Manager",
+      "value": "Wendy Flynn"
+    },
+    {
+      "file": "testjob.spec.js",
+      "label": "Recruiter",
+      "value": "Conrad Recruiter"
+    },
+    {
+      "file": "testjob.spec.js",
+      "label": "Worker Type",
+      "value": "Professional"
+    },
+    {
+      "file": "testscriptwithsc.spec.js",
+      "label": "Create Requisition Using",
+      "value": "Job"
+    },
+    {
+      "file": "testscriptwithsc.spec.js",
+      "label": "Job",
+      "value": "Account Executive"
+    },
+    {
+      "file": "testscriptwithsc.spec.js",
+      "label": "Hiring Manager",
+      "value": "Wendy Flynn"
+    },
+    {
+      "file": "testscriptwithsc.spec.js",
+      "label": "Recruiter",
+      "value": "Conrad Recruiter"
+    },
+    {
+      "file": "testscriptwithsc.spec.js",
+      "label": "Recruiting Type",
+      "value": "Professional"
+    }
+  ],
+  "uses_click_continue": [
+    {
+      "file": "finaltestscript.spec.js",
+      "count": 6
+    },
+    {
+      "file": "jobreq.spec.js",
+      "count": 12
+    },
+    {
+      "file": "test1.spec.js",
+      "count": 9
+    },
+    {
+      "file": "test2.spec.js",
+      "count": 8
+    },
+    {
+      "file": "testing.spec.js",
+      "count": 15
+    },
+    {
+      "file": "testjob.spec.js",
+      "count": 5
+    },
+    {
+      "file": "testscriptwithsc.spec.js",
+      "count": 5
+    }
+  ],
+  "wizard_headings_waited": [
+    {
+      "file": "finaltestscript.spec.js",
+      "heading": "/basic info/i"
+    },
+    {
+      "file": "finaltestscript.spec.js",
+      "heading": "/requisition structure/i"
+    },
+    {
+      "file": "jobreq.spec.js",
+      "heading": "/basic info/i"
+    },
+    {
+      "file": "test1.spec.js",
+      "heading": "/basic info/i"
+    },
+    {
+      "file": "test1.spec.js",
+      "heading": "/requisition structure/i"
+    },
+    {
+      "file": "test1.spec.js",
+      "heading": "/details/i"
+    },
+    {
+      "file": "test1.spec.js",
+      "heading": "/configuration/i"
+    },
+    {
+      "file": "test1.spec.js",
+      "heading": "/interview questionnaires/i"
+    },
+    {
+      "file": "test2.spec.js",
+      "heading": "/basic info/i"
+    },
+    {
+      "file": "test2.spec.js",
+      "heading": "/requisition structure/i"
+    },
+    {
+      "file": "test2.spec.js",
+      "heading": "/details/i"
+    },
+    {
+      "file": "test2.spec.js",
+      "heading": "/configuration/i"
+    },
+    {
+      "file": "test2.spec.js",
+      "heading": "/interview questionnaires/i"
+    },
+    {
+      "file": "testing.spec.js",
+      "heading": "/basic info/i"
+    },
+    {
+      "file": "testing.spec.js",
+      "heading": "/requisition structure/i"
+    },
+    {
+      "file": "testing.spec.js",
+      "heading": "/work requirements/i"
+    },
+    {
+      "file": "testing.spec.js",
+      "heading": "/posting description/i"
+    },
+    {
+      "file": "testing.spec.js",
+      "heading": "/skills/i"
+    },
+    {
+      "file": "testing.spec.js",
+      "heading": "/offer info/i"
+    },
+    {
+      "file": "testing.spec.js",
+      "heading": "/estimated time to hire/i"
+    },
+    {
+      "file": "testing.spec.js",
+      "heading": "/attachments/i"
+    },
+    {
+      "file": "testing.spec.js",
+      "heading": "/configuration/i"
+    },
+    {
+      "file": "testing.spec.js",
+      "heading": "/prescreening questions/i"
+    },
+    {
+      "file": "testing.spec.js",
+      "heading": "/interview questionnaires/i"
+    },
+    {
+      "file": "testjob.spec.js",
+      "heading": "/basic info/i"
+    },
+    {
+      "file": "testscriptwithsc.spec.js",
+      "heading": "/basic info/i"
+    },
+    {
+      "file": "testscriptwithsc.spec.js",
+      "heading": "/requisition structure/i"
+    }
+  ],
+  "uses_submit": [
+    {
+      "file": "finaltestscript.spec.js",
+      "count": 1
+    },
+    {
+      "file": "jobreq.spec.js",
+      "count": 1
+    },
+    {
+      "file": "test1.spec.js",
+      "count": 1
+    },
+    {
+      "file": "test2.spec.js",
+      "count": 1
+    },
+    {
+      "file": "testing.spec.js",
+      "count": 1
+    },
+    {
+      "file": "testjob.spec.js",
+      "count": 1
+    },
+    {
+      "file": "testscriptwithsc.spec.js",
+      "count": 1
+    }
+  ],
+  "search_selects": [
+    {
+      "file": "jobreq.spec.js",
+      "label": "Hiring Manager",
+      "value": "Wendy"
+    },
+    {
+      "file": "jobreq.spec.js",
+      "label": "Recruiter",
+      "value": "Conrad"
+    }
+  ]
+}

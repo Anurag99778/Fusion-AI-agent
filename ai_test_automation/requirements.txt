@@ -1,0 +1,14 @@
+pandas==2.2.0
+openpyxl==3.1.2
+python-dotenv
+langchain-openai
+langchain-core
+langchain-community
+langchain-text-splitters
+langgraph
+mcp
+langchain-mcp-adapters
+chromadb
+sentence-transformers
+docx2txt
+playwright

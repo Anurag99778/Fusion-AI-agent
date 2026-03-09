@@ -1,0 +1,18 @@
+ORACLE FUSION NAVIGATION GUIDE
+
+1. CREATING A JOB REQUISITION
+To create a job requisition in Oracle Fusion:
+- Expand the main menu and navigate to "My Client Groups".
+- Under "My Client Groups", select the "Hiring" application.
+- In the Hiring dashboard, locate and click on "Job Requisitions".
+- On the top right corner of the Job Requisitions page, click the "Create" button.
+- A form will open. Enter the "Job Title" in the required field.
+- Fill out any additional details and explicitly click the "Submit" button to save.
+
+2. HIRING AN EMPLOYEE
+To hire a new person:
+- Expand the main menu and navigate to "My Client Groups".
+- Select "New Person".
+- Click on "Hire an Employee".
+- Enter the Personal Details (First Name, Last Name, Date of Birth).
+- Click "Save" to register the employee into the system.

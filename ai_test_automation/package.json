@@ -1,0 +1,8 @@
+{
+  "devDependencies": {
+    "@playwright/test": "^1.58.2"
+  },
+  "dependencies": {
+    "@executeautomation/playwright-mcp-server": "^1.0.12"
+  }
+}

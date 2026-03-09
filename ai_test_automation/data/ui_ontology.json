@@ -1,0 +1,343 @@
+{
+  "version": "1.0",
+  "description": "UI Action Ontology for Oracle Fusion Redwood (OJET) Components",
+  "components": {
+    "Button": {
+      "ojet_tags": [
+        "oj-button",
+        "oj-c-button",
+        "oj-c-progress-button"
+      ],
+      "html_fallback": "button",
+      "actions": [
+        "Click",
+        "Submit"
+      ],
+      "utility_function": "redwoodClick(page, label)",
+      "playwright_strategy": [
+        "page.getByRole('button', { name: label }).click()",
+        "page.locator('oj-button').filter({ hasText: label }).click()",
+        "page.locator(`oj-c-button[label='${label}']`).click()"
+      ],
+      "notes": "Prefer getByRole for buttons. For oj-c-progress-button use label attribute."
+    },
+    "InputField": {
+      "ojet_tags": [
+        "oj-input-text",
+        "oj-input-number",
+        "oj-text-area"
+      ],
+      "html_fallback": "input[type='text']",
+      "actions": [
+        "EnterText",
+        "Clear"
+      ],
+      "utility_function": "redwoodInput(page, fieldLabel, value)",
+      "playwright_strategy": [
+        "page.getByLabel(fieldLabel).fill(value)",
+        "page.locator('oj-input-text').filter({ hasText: fieldLabel }).locator('input').fill(value)",
+        "page.locator(`oj-input-text[label='${fieldLabel}'] input`).fill(value)"
+      ],
+      "notes": "Always use getByLabel first. The real <input> is nested inside the oj-input-text shadow."
+    },
+    "PasswordField": {
+      "ojet_tags": [
+        "oj-input-password"
+      ],
+      "html_fallback": "input[type='password']",
+      "actions": [
+        "EnterText"
+      ],
+      "utility_function": "redwoodInput(page, fieldLabel, value)",
+      "playwright_strategy": [
+        "page.getByLabel(fieldLabel).fill(value)",
+        "page.locator('input[type=password]').fill(value)"
+      ],
+      "notes": "Oracle login password field. Use getByLabel or type=password selector."
+    },
+    "Dropdown": {
+      "ojet_tags": [
+        "oj-select-single",
+        "oj-select-many",
+        "oj-c-select-single"
+      ],
+      "html_fallback": "select",
+      "actions": [
+        "SelectOption"
+      ],
+      "utility_function": "redwoodDropdown(page, label, optionText)",
+      "playwright_strategy": [
+        "page.getByLabel(label).click(); await page.getByRole('option', { name: optionText }).click()",
+        "page.locator(`oj-select-single[label='${label}']`).click(); await page.getByRole('listbox').getByText(optionText).click()",
+        "page.locator('oj-select-single').filter({ hasText: label }).click()"
+      ],
+      "notes": "Click the field to open list, then select option. Redwood dropdowns use oj-listbox-popup. May need waitForSelector on the popup."
+    },
+    "SearchableDropdown": {
+      "ojet_tags": [
+        "oj-select-single[search-enabled]",
+        "oj-combobox-one"
+      ],
+      "html_fallback": null,
+      "actions": [
+        "SearchAndSelect"
+      ],
+      "utility_function": "redwoodSearchDropdown(page, label, searchText)",
+      "playwright_strategy": [
+        "page.getByLabel(label).click(); await page.getByLabel(label).fill(searchText); await page.getByRole('option', { name: searchText }).click()",
+        "page.locator(`oj-select-single[label='${label}'] input`).fill(searchText); await page.getByRole('option').first().click()"
+      ],
+      "notes": "Type in the field to filter options, then click. Handle loading spinner before clicking option."
+    },
+    "Checkbox": {
+      "ojet_tags": [
+        "oj-checkboxset",
+        "oj-c-checkboxset"
+      ],
+      "html_fallback": "input[type='checkbox']",
+      "actions": [
+        "Check",
+        "Uncheck"
+      ],
+      "utility_function": "redwoodCheckbox(page, label, check=True)",
+      "playwright_strategy": [
+        "page.getByLabel(label).check()",
+        "page.locator('oj-checkboxset').filter({ hasText: label }).locator('input[type=checkbox]').check()"
+      ],
+      "notes": "Use getByLabel for single checkboxes. For checkboxsets, filter by group label then check individual options."
+    },
+    "RadioButton": {
+      "ojet_tags": [
+        "oj-radioset",
+        "oj-c-radioset"
+      ],
+      "html_fallback": "input[type='radio']",
+      "actions": [
+        "Select"
+      ],
+      "utility_function": "redwoodRadio(page, groupLabel, optionLabel)",
+      "playwright_strategy": [
+        "page.getByRole('radio', { name: optionLabel }).check()",
+        "page.locator('oj-radioset').filter({ hasText: groupLabel }).getByLabel(optionLabel).check()"
+      ],
+      "notes": "Radio buttons in Redwood are grouped in oj-radioset. Target individual options by label."
+    },
+    "DatePicker": {
+      "ojet_tags": [
+        "oj-date-picker",
+        "oj-input-date"
+      ],
+      "html_fallback": "input[type='date']",
+      "actions": [
+        "SetDate"
+      ],
+      "utility_function": "redwoodDate(page, label, dateValue)",
+      "playwright_strategy": [
+        "page.getByLabel(label).fill(dateValue)",
+        "page.locator(`oj-input-date[label='${label}'] input`).fill(dateValue)"
+      ],
+      "notes": "Date format typically MM/DD/YYYY for Oracle Fusion. Use fill() directly on the input."
+    },
+    "Tab": {
+      "ojet_tags": [
+        "oj-tab-bar",
+        "oj-c-tab-bar"
+      ],
+      "html_fallback": "[role='tab']",
+      "actions": [
+        "Click"
+      ],
+      "utility_function": "redwoodTab(page, tabLabel)",
+      "playwright_strategy": [
+        "page.getByRole('tab', { name: tabLabel }).click()",
+        "page.locator('oj-tab-bar').getByText(tabLabel).click()"
+      ],
+      "notes": "Wait for tab panel to load after clicking."
+    },
+    "Dialog": {
+      "ojet_tags": [
+        "oj-dialog",
+        "oj-c-dialog"
+      ],
+      "html_fallback": "[role='dialog']",
+      "actions": [
+        "Confirm",
+        "Cancel",
+        "Close"
+      ],
+      "utility_function": "redwoodDialog(page, action)",
+      "playwright_strategy": [
+        "page.getByRole('dialog').getByRole('button', { name: action }).click()",
+        "page.locator('oj-dialog').getByRole('button', { name: action }).click()"
+      ],
+      "notes": "Wait for dialog to appear before interacting. Use waitForSelector('[role=dialog]')."
+    },
+    "Table": {
+      "ojet_tags": [
+        "oj-table",
+        "oj-c-table"
+      ],
+      "html_fallback": "table",
+      "actions": [
+        "SelectRow",
+        "ClickCell",
+        "VerifyData"
+      ],
+      "utility_function": "redwoodTableSelect(page, rowText)",
+      "playwright_strategy": [
+        "page.getByRole('row', { name: rowText }).click()",
+        "page.locator('oj-table').getByRole('row').filter({ hasText: rowText }).click()"
+      ],
+      "notes": "Tables may load lazily. Wait for rows to appear before interacting."
+    },
+    "NavigationMenu": {
+      "ojet_tags": [
+        "oj-navigation-list",
+        "oj-train"
+      ],
+      "html_fallback": "nav",
+      "actions": [
+        "Navigate",
+        "Click"
+      ],
+      "utility_function": "redwoodNavigate(page, menuPath)",
+      "playwright_strategy": [
+        "page.getByRole('navigation').getByText(menuItem).click()",
+        "page.locator('oj-navigation-list').getByText(menuItem).click()"
+      ],
+      "notes": "Oracle Fusion uses hamburger menu. May need to expand sections before clicking."
+    },
+    "WizardStep": {
+      "ojet_tags": [
+        "oj-train",
+        "oj-progress-list"
+      ],
+      "html_fallback": "[role='progressbar']",
+      "actions": [
+        "Continue",
+        "Back"
+      ],
+      "utility_function": "clickContinue(page)",
+      "playwright_strategy": [
+        "page.getByRole('button', { name: /continue|next|save and continue/i }).click()",
+        "page.locator('oj-button').filter({ hasText: /Continue/i }).click()"
+      ],
+      "notes": "Wizard steps in requisition creation. Wait 15s after each Continue for Redwood to render next step."
+    },
+    "FileUpload": {
+      "ojet_tags": [
+        "oj-file-picker"
+      ],
+      "html_fallback": "input[type='file']",
+      "actions": [
+        "Upload"
+      ],
+      "utility_function": "redwoodUpload(page, label, filePath)",
+      "playwright_strategy": [
+        "page.locator('input[type=file]').setInputFiles(filePath)",
+        "page.locator('oj-file-picker').locator('input[type=file]').setInputFiles(filePath)"
+      ],
+      "notes": "setInputFiles bypasses OS file dialog. Use absolute paths."
+    }
+  },
+  "oracle_fusion_navigation": {
+    "login": {
+      "url_pattern": "/fscmUI/faces/FuseWelcome",
+      "username_selector": "input[name='userid'], oj-input-text input",
+      "password_selector": "input[type='password'], oj-input-password input",
+      "submit": "Enter key or button[id*='Submit']"
+    },
+    "home": {
+      "url_pattern": "/fscmUI/faces/FuseWelcome",
+      "hamburger_menu": "[title='Navigator']",
+      "my_client_groups": "My Client Groups",
+      "hiring": "Hiring"
+    },
+    "create_requisition": {
+      "url_pattern": "/fscmUI/redwood/recruiting-hiring/requisition/create",
+      "create_button": "Create",
+      "wizard_steps": [
+        "Basic Info",
+        "Details",
+        "Work Requirements",
+        "Posting Description",
+        "Offer Info",
+        "Attachments",
+        "Candidate Selection Process",
+        "Interview Questionnaires",
+        "Background Checks"
+      ]
+    }
+  },
+  "timing_rules": {
+    "page_navigation_wait": 15000,
+    "dropdown_open_wait": 2000,
+    "wizard_step_wait": 15000,
+    "dialog_appear_wait": 3000,
+    "table_load_wait": 5000
+  },
+  "self_healing_strategies": [
+    "Try getByRole before getByLabel before locator()",
+    "If element not found, check if it moved inside a dialog",
+    "If dropdown stuck, press Escape then reopen",
+    "If button not clickable, scroll it into view first",
+    "If label changed, search by role + nearby text context"
+  ],
+  "proven_dropdown_fields": [
+    "Candidate Selection Process",
+    "Create Requisition Using",
+    "External Application Flow",
+    "Hiring Manager",
+    "Job",
+    "Recruiter",
+    "Recruiting Type",
+    "Worker Type"
+  ],
+  "proven_navigation_links": {
+    "Time and Absences": 4,
+    "My Client Groups": 1,
+    "Tools": 1,
+    "Reports and Analytics": 1,
+    "OK": 1,
+    "Opportunity Marketplace": 1
+  },
+  "proven_selectors": {
+    "oj_select_single": {
+      "label_locator": "page.locator('oj-label label', { hasText: labelText }).first()",
+      "component_locator": "label.locator('xpath=ancestor::oj-select-single').first()",
+      "arrow_locator": "selectSingle.locator('.oj-searchselect-arrow').first()",
+      "open_method": "dispatchEvent(new MouseEvent('mousedown/mouseup/click', { bubbles: true }))",
+      "filter_input": "selectSingle.locator('oj-input-text.oj-searchselect-filter input').first()",
+      "commit_method": "filterInput.fill(value) + press('Enter') x3 with 300ms gaps",
+      "verify_input": "selectSingle.locator('input[id$=\"|input\"]').first()",
+      "source": "Confirmed in jobreq.spec.js, finaltestscript.spec.js, test1.spec.js, test2.spec.js"
+    },
+    "oj_c_progress_button_continue": {
+      "locator": "page.locator('oj-c-progress-button[aria-label=\"Continue\"], oj-c-progress-button:has-text(\"Continue\")').first()",
+      "click_method": "dispatchEvent(new CustomEvent('ojAction', { bubbles: true }))",
+      "wait_after": "waitForFunction(() => !document.querySelector('.oj-progress-spinner'))",
+      "source": "Confirmed in jobreq.spec.js, finaltestscript.spec.js, test1.spec.js"
+    },
+    "login": {
+      "idcs_username": "#idcs-signin-basic-signin-form-username",
+      "adf_username_role": "getByRole('textbox', { name: /user name/i })",
+      "password": "input[type='password'] or getByRole('textbox', { name: /password/i })",
+      "submit": "getByRole('button', { name: /sign in/i }) or press('Enter')",
+      "wait_home": "page.waitForSelector('a:has-text(\"Home\")', { timeout: 180000 })",
+      "source": "Confirmed in all 14 scripts"
+    },
+    "wizard_interactive_wait": {
+      "method": "waitForFunction(() => Array.from(document.querySelectorAll('input')).some(i => i.offsetParent !== null && !i.disabled && !i.readOnly))",
+      "source": "Confirmed in jobreq.spec.js, finaltestscript.spec.js"
+    },
+    "spinner_wait": {
+      "method": "waitForFunction(() => !document.querySelector('.oj-progress-spinner') && !document.querySelector('[aria-busy=\"true\"]'))",
+      "source": "Confirmed in test1.spec.js"
+    },
+    "adf_input_field": {
+      "locator": "page.locator('input[aria-label=\"<FieldName>\"]')",
+      "fill_method": "page.keyboard.type(value, { delay: 100 }) + press('Tab')",
+      "source": "Confirmed in createGrade.spec.js"
+    }
+  }
+}
